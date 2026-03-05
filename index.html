@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Bank</title>
+</head>
+<body>
+    <div id="login" class="login active">
+        <button id="reset"></button>
+        <span style="font-size: 64px;"><b>ВХОД</b></span>
+        <input type="password" id="pass" placeholder="Пароль">
+        <label id="err"></label>
+        <button type="submit" id="baton">Войти</button>
+    </div>
+
+    <div id="screen" class="screen">
+        <button id="vihod">Выход</button>
+        <span style="font-size: 64px;">КОШЕЛЁК<br></span>
+        <span><br>Баланс:</span>
+        <label id="balance" type="number">0</label>
+        <button id="ras" class="knopki">Добавить расходы</button>
+        <button id="doh" class="knopki">Добавить доходы</button>
+        <button id="statistic">Статистика</button>
+        <div id="okno" class="okno">
+            <div id="rashod" class="rashod">
+                <input placeholder="Введите расходы" type="text" class="input" id="stul"><br>
+                <button id="dobavka" class="baton">Добавить</button>
+                <select id="category_rashod" class="input2">
+                    <option value="Еда">Еда</option>
+                    <option value="Развлечения">Развлечения</option>
+                    <option value="Одежда">Одежда</option>
+                    <option value="Здоровье">Здоровье</option>
+                    <option value="Другое">Другое</option>
+                </select>
+                <input type="date" id="date_rashod" class="input2">
+            </div>
+            <div id="dohod" class="dohod">
+                <input placeholder="Введите доходы" type="text" class="input"  id="taburet"><br>
+                <button id="otpr" class="baton">Добавить</button>
+                <select id="category_dohod" class="input2">
+                    <option value="Зарплата">Зарплата</option>
+                    <option value="Фриланс">Фриланс</option>
+                    <option value="Подарки">Подарки</option>
+                    <option value="Инвестиции">Инвестиции</option>
+                    <option value="Другое">Другое</option>
+                </select>
+                <input type="date" id="date_dohod" class="input2">
+            </div>
+            <div id="shvabra" class="shvabra">
+                <div id="stats_display" class="stats-display"></div>
+            </div>
+        </div>
+        <button class="smena" id="good">Смена пароля</button>
+        <div class="parol" id="prikol">
+            <input type="password" id="qcold" placeholder="Введите новый пароль">
+            <button class="smena" id="tut">Изменить пароль</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
